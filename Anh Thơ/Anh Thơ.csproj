@@ -6,12 +6,11 @@
     <RootNamespace>Anh_Thơ</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject></StartupObject>
+    <StartupObject>Anh_Thơ.Session_6.Exercises_08</StartupObject>
   </PropertyGroup>
 
   <ItemGroup>
     <Folder Include="Session 7\" />
-    <Folder Include="Session 6\" />
   </ItemGroup>
 
 </Project>
